@@ -3,6 +3,12 @@ import { View, Text, Page } from "@react-pdf/renderer";
 import ReportFooter from "./ReportFooter";
 import { tableStyles } from "../styles";
 
+/**
+ * Column definition type inspired by React Table (TanStack Table)
+ * - Uses similar column definition pattern with header and accessor
+ * - Supports both property keys and accessor functions for type safety
+ * - Includes flexible column sizing options (width/flex)
+ */
 export type Column<T> = {
   header: ReactNode;
   accessor: keyof T | ((row: T) => ReactNode);
@@ -23,6 +29,16 @@ type TableProps<T> = {
   };
 };
 
+/**
+ * Paginated Table Component for PDF Generation
+ *
+ * Inspired by React Table's API design but built for @react-pdf/renderer:
+ * - Generic type safety with <T> for data and columns
+ * - Declarative column configuration similar to React Table
+ * - Data-driven rendering with flexible accessor patterns
+ * - Built-in pagination for PDF page breaks
+ * - Automatic header repetition across pages
+ */
 function PaginatedTable<T>({
   columns,
   data,

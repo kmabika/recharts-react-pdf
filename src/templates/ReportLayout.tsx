@@ -4,7 +4,7 @@ import React from "react";
 import { convertDateTimeToUTC } from "../utils/timeFormatter";
 import BarChart from "./components/BarChart";
 import PaginatedTable from "./components/PaginatedTable";
-import DonutChart from "./components/PieChart";
+import DonutChart from "./components/DonutChart";
 import ReportFooter from "./components/ReportFooter";
 import ReportTable from "./components/ReportsTable";
 import {
