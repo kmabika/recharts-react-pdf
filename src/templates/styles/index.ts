@@ -1,0 +1,197 @@
+import { StyleSheet } from "@react-pdf/renderer";
+
+export const styles = StyleSheet.create({
+  page: {
+    fontSize: 11,
+    flexDirection: "column",
+    padding: 24,
+    fontFamily: "Museo",
+  },
+  image: {
+    width: 84,
+    height: 84,
+    marginBottom: 32,
+  },
+  imageFooter: {
+    width: 24,
+    height: 24,
+    marginBottom: 40,
+  },
+  reportHeader: {
+    fontSize: "18px",
+    fontWeight: 600,
+    marginBottom: 32,
+  },
+  card: {
+    padding: 24,
+    width: "100%",
+    border: 1,
+    borderRadius: 16,
+    borderColor: "#DCDFEA",
+  },
+  header: {
+    fontSize: "14px",
+    fontWeight: 600,
+    color: "#404968",
+  },
+  label: {
+    fontSize: "12px",
+    fontWeight: 600,
+    color: "#7D89B0",
+  },
+  value: {
+    fontSize: "12px",
+    fontWeight: 400,
+    color: "#7D89B0",
+  },
+  badge: {
+    backgroundColor: "#EFF1F5",
+    borderRadius: 16,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    alignSelf: "flex-start",
+  },
+  circle: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: "#FF6961",
+    marginRight: 4,
+  },
+  text: {
+    fontSize: "10px",
+    color: "#6F6F6F",
+  },
+  metricsContainer: {
+    width: "100%",
+    paddingVertical: 12,
+  },
+  metricsHeader: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: "#404968",
+    marginBottom: 16,
+  },
+  row: {
+    display: "flex",
+    flexDirection: "row",
+    justifyContent: "space-between",
+    flexWrap: "wrap",
+  },
+  metricBox: {
+    width: "23%",
+    padding: 12,
+    height: "100%",
+    display: "flex",
+    flexDirection: "column",
+    backgroundColor: "white",
+    borderRadius: 16,
+    borderColor: "#DCDFEA",
+    borderWidth: 1,
+    textAlign: "center",
+    marginBottom: 12,
+    elevation: 1,
+  },
+  metricTitle: {
+    fontSize: 14,
+    color: "#404968",
+    marginBottom: 8,
+    fontWeight: 600,
+    textAlign: "left",
+  },
+  metricValue: {
+    fontSize: 32,
+    fontWeight: "bold",
+    color: "#404968",
+    marginBottom: 4,
+    textAlign: "left",
+  },
+  metricUnit: {
+    fontSize: 14,
+    color: "#404968",
+    textAlign: "left",
+  },
+});
+
+export const tableStyles = StyleSheet.create({
+  table: {
+    width: "100%",
+    border: 1,
+    borderRadius: 16,
+    borderColor: "#DCDFEA",
+  },
+  page: {
+    fontSize: 11,
+    flexDirection: "column",
+    padding: 24,
+    fontFamily: "Museo",
+  },
+  row: {
+    display: "flex",
+    flexDirection: "row",
+    borderTop: 1,
+    borderTopColor: "#DCDFEA",
+    paddingVertical: 4,
+  },
+  header: {
+    borderTop: 1,
+    borderTopColor: "#DCDFEA",
+  },
+  description: {
+    fontSize: 12,
+    color: "#7D89B0",
+  },
+  title: {
+    fontSize: 14,
+    fontWeight: 600,
+    color: "#30374F",
+  },
+  bold: {
+    fontWeight: 600,
+    color: "#5D6B98",
+    fontSize: 10,
+  },
+  cell: {
+    paddingHorizontal: 18,
+    paddingVertical: 12,
+    display: "flex",
+    flexDirection: "row",
+    alignItems: "center",
+    textTransform: "uppercase",
+  },
+  badge: {
+    paddingHorizontal: 6,
+    paddingVertical: 4,
+    backgroundColor: "#EFF1F5",
+    color: "#7D89B0",
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+    flexDirection: "row",
+    height: 22,
+    width: 22,
+  },
+  badgeCircle: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: "#FF6961",
+    marginRight: 4,
+  },
+  badgeText: {
+    fontSize: 10,
+    color: "#7D89B0",
+    textTransform: "uppercase",
+  },
+  descriptionText: {
+    fontSize: 10,
+    color: "#7D89B0",
+  },
+  pageSpacing: {
+    paddingTop: 20,
+    paddingBottom: 20,
+  },
+});
